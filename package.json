@@ -1,0 +1,15 @@
+{
+  "name": "@jkeskikangas/pi-autocompact",
+  "version": "0.1.0",
+  "description": "Pi extension that auto-compacts when context usage reaches 40% of the window or 400k tokens, whichever is lower.",
+  "keywords": ["pi-package", "pi", "pi-extension", "compaction", "context"],
+  "license": "MIT",
+  "author": "Jarno Keskikangas",
+  "repository": { "type": "git", "url": "git+https://github.com/jkeskikangas/pi-autocompact.git" },
+  "homepage": "https://github.com/jkeskikangas/pi-autocompact#readme",
+  "bugs": { "url": "https://github.com/jkeskikangas/pi-autocompact/issues" },
+  "type": "module",
+  "files": ["extensions", "README.md", "LICENSE"],
+  "pi": { "extensions": ["./extensions/auto-compact.ts"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" }
+}
