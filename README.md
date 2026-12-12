@@ -11,7 +11,7 @@ A [Pi](https://github.com/earendil-works/pi) extension that compacts a session a
 ## Install
 
 ```sh
-pi install npm:@jkeskikangas/pi-autocompact   # once published
+pi install npm:pi-autocompact
 # or from git
 pi install git:github.com/jkeskikangas/pi-autocompact
 ```
