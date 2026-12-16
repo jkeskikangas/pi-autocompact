@@ -1,5 +1,5 @@
 {
-  "name": "pi-autocompact",
+  "name": "@jkeskikangas/pi-autocompact",
   "version": "0.1.0",
   "description": "Pi extension that auto-compacts when context usage reaches 40% of the window or 400k tokens, whichever is lower.",
   "keywords": ["pi-package", "pi", "pi-extension", "compaction", "context"],
